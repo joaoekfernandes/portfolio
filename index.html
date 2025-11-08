@@ -1,0 +1,1809 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="/favicon/site.webmanifest" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>João's Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" crossorigin="" href="style.css" />
+  </head>
+  <body>
+    <div id="root">
+      <div class="bg-black text-white min-h-screen">
+        <!-- navbar -->
+        <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-sm">
+          <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+              <div class="flex items-center gap-2">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-rocket w-8 h-8 text-cyan-400">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                  <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                </svg>
+                <span class="text-3xl bg-gradient-to-r from-cyan-400 via-purple-500 to-green-400 text-transparent bg-clip-text">JvF</span>
+              </div>
+
+              <!-- Header !!! -->
+              <div class="hidden md:flex gap-6">
+                <a
+                  href="#home"
+                  class="nav-link cursor-pointer transition-colors capitalize text-lg text-cyan-400 relative after:content-[&quot;&quot;] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-violet-400 active">
+                  home
+                </a>
+                <a
+                  href="#education"
+                  class="nav-link cursor-pointer transition-colors capitalize text-lg text-cyan-400 relative after:content-[&quot;&quot;] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-violet-400 active">
+                  education
+                </a>
+                <a
+                  href="#experience"
+                  class="nav-link cursor-pointer transition-colors capitalize text-lg text-cyan-400 relative after:content-[&quot;&quot;] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-violet-400 active">
+                  experience
+                </a>
+                <a
+                  href="#projects"
+                  class="nav-link cursor-pointer transition-colors capitalize text-lg text-cyan-400 relative after:content-[&quot;&quot;] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-violet-400 active">
+                  projects
+                </a>
+                <a
+                  href="#skills"
+                  class="nav-link cursor-pointer transition-colors capitalize text-lg text-cyan-400 relative after:content-[&quot;&quot;] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-violet-400 active">
+                  skills
+                </a>
+                <a
+                  href="#contact"
+                  class="nav-link cursor-pointer transition-colors capitalize text-lg text-cyan-400 relative after:content-[&quot;&quot;] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-0.5 after:bg-gradient-to-r after:from-cyan-400 after:to-violet-400 active">
+                  contact
+                </a>
+              </div>
+              <button class="md:hidden text-white hover:text-cyan-400 transition-colors">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-menu">
+                  <line x1="4" x2="20" y1="12" y2="12"></line>
+                  <line x1="4" x2="20" y1="6" y2="6"></line>
+                  <line x1="4" x2="20" y1="18" y2="18"></line>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Name and information -->
+        <section id="home" class="relative min-h-screen flex items-center content-section">
+          <div class="container mx-auto px-4 pt-20 relative z-20">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+              <div class="text-center md:text-left">
+                <!-- MOBILE PHOTO VERSION -->
+                <div class="flex items-center justify-center mb-6 md:hidden">
+                  <img src="assets/photo.jpeg" alt="João Vitor Fernandes" class="w-24 h-24 rounded-full object-cover border-2 border-cyan-400 mr-4" />
+
+                  <div class="text-left">
+                    <h1 class="text-3xl font text-white">João Vitor Fernandes</h1>
+                    <h2 class="text-xl text-cyan-400">Computer Science</h2>
+                    <p class="text-gray-200 text-sm">Data Science and AI Minors</p>
+                  </div>
+                </div>
+                <div class="hidden md:block">
+                  <h1 class="text-4xl md:text-6xl font mb-6 text-white">João Vitor Fernandes</h1>
+                  <h2 class="text-2xl md:text-3xl mb-6 text-cyan-400">
+                    Computer Science Major
+                    <br />
+                    <span class="text-2xl">Data Science and AI Minors</span>
+                  </h2>
+                </div>
+
+                <p class="text-sm md:max-w-[600px] max-w-[500px] md:text-lg mb-8 text-gray-200 mx-auto md:mx-0">
+                  Computer Science student @ Lake Forest College passionate about AI and healthcare. Eager to apply my skills in real-world projects and internships to drive innovation and efficiency.
+                </p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-4">
+                  <a
+                    href="assets/resume.pdf"
+                    download=""
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full sm:w-auto flex items-center justify-center px-6 py-3 bg-gradient-to-r from-cyan-500 to-violet-500 rounded-lg hover:from-cyan-600 hover:to-violet-600 transition-all">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-download w-5 h-5 mr-2">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="7 10 12 15 17 10"></polyline>
+                      <line x1="12" x2="12" y1="15" y2="3"></line>
+                    </svg>
+                    Download Resume
+                  </a>
+
+                  <a
+                    href="https://github.com/joaoekfernandes"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full sm:w-auto flex items-center justify-center px-6 py-3 border border-cyan-500 rounded-lg hover:bg-cyan-500/10 transition-all">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-github w-5 h-5 mr-2">
+                      <path
+                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                      <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                    GitHub
+                  </a>
+
+                  <a
+                    href="https://linkedin.com/in/joaoekfernandes/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="w-full sm:w-auto flex items-center justify-center px-6 py-3 border border-cyan-500 rounded-lg hover:bg-cyan-500/10 transition-all">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-linkedin w-5 h-5 mr-2">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect width="4" height="12" x="2" y="9"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    LinkedIn
+                  </a>
+                </div>
+              </div>
+
+              <!-- DESKTOP PHOTO VERSION -->
+              <div class="relative mt-8 md:mt-0 hidden md:block">
+                <div class="absolute inset-0 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] z-10 opacity-50 md:opacity-100" id="imageSphere">
+                  <canvas
+                    data-generated="false"
+                    style="width: 100% !important; height: 100% !important; position: fixed !important; z-index: 0 !important; top: 0px !important; left: 0px !important; pointer-events: none"
+                    aria-hidden="true"
+                    width="1200"
+                    height="1200"></canvas>
+                </div>
+                <img src="assets/photo.jpeg" alt="João Vitor Fernandes" class="w-48 h-48 md:w-64 md:h-64 mx-auto rounded-full object-cover border-4 border-cyan-400 relative z-20" />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- goals -->
+        <section id="objective" class="py-20 relative z-20">
+          <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div class="bg-black/50 p-6 md:p-8 rounded-lg border border-cyan-900 hover:border-cyan-400 transition-all backdrop-blur-sm">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-target w-12 h-12 text-cyan-400 mb-4">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <circle cx="12" cy="12" r="6"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                </svg>
+                <h3 class="text-xl font-bold mb-4 text-white">Vision</h3>
+                <p class="text-gray-200">To become one of the world's leading expert in Engineering, pushing the boundaries of what's possible in human-robot interaction and autonomous systems.</p>
+              </div>
+              <div class="bg-black/50 p-6 md:p-8 rounded-lg border border-violet-900 hover:border-violet-400 transition-all backdrop-blur-sm">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-star w-12 h-12 text-violet-400 mb-4">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+                <h3 class="text-xl font-bold mb-4 text-white">Mission</h3>
+                <p class="text-gray-200">Dedicated to continuous learning, innovation, and excellence in every project. Committed to making robotics more accessible and beneficial to humanity.</p>
+              </div>
+              <div class="bg-black/50 p-6 md:p-8 rounded-lg border border-cyan-900 hover:border-cyan-400 transition-all backdrop-blur-sm">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-trophy w-12 h-12 text-cyan-400 mb-4">
+                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                  <path d="M4 22h16"></path>
+                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                </svg>
+                <h3 class="text-xl font-bold mb-4 text-white">Goals</h3>
+                <p class="text-gray-200">To revolutionize the field i work in through groundbreaking research, innovative solutions, and inspiring the next generation of engineers.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- education -->
+        <section id="education" class="py-20 relative z-10">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center gap-4 justify-center mb-12">
+              <div class="relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-violet-400 rounded-lg blur opacity-75"></div>
+                <div class="relative bg-black rounded-lg p-4">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-graduation-cap text-cyan-400">
+                    <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path>
+                    <path d="M22 10v6"></path>
+                    <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path>
+                  </svg>
+                </div>
+              </div>
+              <h2 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-violet-400">Education</h2>
+            </div>
+            <div class="space-y-8 transition-all duration-1000 opacity-100 translate-y-0">
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <h3 class="text-2xl font-bold text-white mb-2">B.S. in Computer Science</h3>
+                <p class="text-cyan-400 text-lg mb-2">Lake FOrest College, IL</p>
+                <p class="text-violet-400 mb-4">2024 - 2028</p>
+                <p class="text-gray-200 mb-4">Minor in Data Science and Artificial Intelligence</p>
+                <ul class="list-disc list-inside text-gray-200">
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">GPA: 3.71/4.0</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Magna Cum Laude</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Dean's List all semesters</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Project Development Club President and Founder</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Men's Tennis Team</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Student-Athlete Advisory Committee (SAAC)</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Athletic Council (AC)</li>
+                </ul>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <h3 class="text-2xl font-bold text-white mb-2">High School</h3>
+                <p class="text-cyan-400 text-lg mb-2">Colégio Santo Agostinho</p>
+                <p class="text-violet-400 mb-4">2019 - 2022</p>
+                <p class="text-gray-200 mb-4">High School Diploma</p>
+                <ul class="list-disc list-inside text-gray-200">
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">GPA 3.7</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Class Representative 2020 - 2021</li>
+                  <li class="mb-1 hover:text-cyan-400 transition-colors">Grêmio Estudantil - 2021</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- experiences -->
+        <section id="experience" class="py-20 relative z-10">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center justify-center gap-4 mb-12">
+              <div class="relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-violet-400 to-cyan-400 rounded-lg blur opacity-75"></div>
+                <div class="relative bg-black rounded-lg p-4">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-briefcase text-violet-400">
+                    <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                  </svg>
+                </div>
+              </div>
+              <h2 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-violet-400 to-cyan-400">Experience</h2>
+            </div>
+            <div class="space-y-8 transition-all duration-1000 opacity-100 translate-y-0">
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex flex-wrap justify-between items-start mb-4">
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Data Analyst and Engineering</h3>
+                    <p class="text-violet-400 text-lg">YD3 LLC</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-cyan-400">Lake Forest, IL</p>
+                    <p class="text-gray-200">January 2026 - May 2026</p>
+                  </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-200 space-y-2">
+                  <li class="hover:text-violet-400 transition-colors">
+                    Responsible for retrieving, collecting, and organizing sports data from NCAA Division III college games using Python scripts and SQL
+                  </li>
+                  <li class="hover:text-violet-400 transition-colors">Explore statistical analyses focusing on key performance metrics, contributing to strategic reports</li>
+                  <li class="hover:text-violet-400 transition-colors">Collaboration with developers, analystis and stakeholders to enhance predictive models and algorithms for sports performance</li>
+                  <li class="hover:text-violet-400 transition-colors">
+                    Applied knowledge in data manipulation, with Pandas, NumPy, and vizualization with libraries (Matplotlib, Seaborn, BeautifulSoup)
+                  </li>
+                </ul>
+              </div>
+              <!-- <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex flex-wrap justify-between items-start mb-4">
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Graduate Teaching Assistant</h3>
+                    <p class="text-violet-400 text-lg">University of Maryland</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-cyan-400">College Park, MD</p>
+                    <p class="text-gray-200">Aug 2021 – May 2023</p>
+                  </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-200 space-y-2">
+                  <li class="hover:text-violet-400 transition-colors">
+                    Assisted in Teaching courses:
+                    <ul class="list-circle list-inside ml-5">
+                      <li class="hover:text-violet-400 transition-colors">1. Assistive Robotics</li>
+                      <li class="hover:text-violet-400 transition-colors">2. Vibrations in Engineering</li>
+                      <li class="hover:text-violet-400 transition-colors">3. Robotic Control and Optimization</li>
+                      <li class="hover:text-violet-400 transition-colors">4. Integrated Product and Process Development</li>
+                    </ul>
+                  </li>
+                  <li class="hover:text-violet-400 transition-colors">Created and graded weekly assignments, held office hours, and mentored students to bridge academic gaps.</li>
+                  <li class="hover:text-violet-400 transition-colors">Encouraged and motivated over 80+ yound minds to excel in coursework and hands-on robotics.</li>
+                </ul>
+              </div> -->
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex flex-wrap justify-between items-start mb-4">
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Full Stack Web Development Intern</h3>
+                    <p class="text-violet-400 text-lg">MM12</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-cyan-400">Rio de Janeiro, Brazil</p>
+                    <p class="text-gray-200">May 2025 - August 2025</p>
+                  </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-200 space-y-2">
+                  <li class="hover:text-violet-400 transition-colors">Collaborates with the development team to design and implement responsive web applications</li>
+                  <li class="hover:text-violet-400 transition-colors">Utilized HTML, CSS, JavaScript, TypeScript to develop user-friendly interfaces</li>
+                  <li class="hover:text-violet-400 transition-colors">
+                    Contributed to the development of the "Bienal do Livro - Rio de Janeiro” app, the largest literary event in Brazil, enhancing user engagement and event accessibility
+                  </li>
+                  <li class="hover:text-violet-400 transition-colors">Improved code efficiency and functionality through debugging and optimization practices</li>
+                  <li class="hover:text-violet-400 transition-colors">Participated in code reviews and team meetings to refine developments workflows and technical skills</li>
+                </ul>
+              </div>
+              <!-- <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex flex-wrap justify-between items-start mb-4">
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Product Design and Production Engineer</h3>
+                    <p class="text-violet-400 text-lg">Pennar Aerospace</p>
+                  </div>
+                  <div class="text-right">
+                    <p class="text-cyan-400">Hyderabad, India</p>
+                    <p class="text-gray-200">May 2019 – July 2019</p>
+                  </div>
+                </div>
+                <ul class="list-disc list-inside text-gray-200 space-y-2">
+                  <li class="hover:text-violet-400 transition-colors">Designed and developed aircraft parts using SolidWorks and AutoCAD.</li>
+                  <li class="hover:text-violet-400 transition-colors">Handled production using CNC machines and 3D printers.</li>
+                  <li class="hover:text-violet-400 transition-colors">Supervised quality control and maintenance of manufacturing equipment.</li>
+                </ul>
+              </div> -->
+            </div>
+          </div>
+        </section>
+
+        <!-- projects -->
+        <section id="projects" class="py-20 relative z-10">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center justify-center gap-4 mb-12">
+              <div class="relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-violet-400 py-2 rounded-lg blur opacity-75"></div>
+                <div class="relative bg-black rounded-lg p-4">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-terminal text-cyan-400">
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" x2="20" y1="19" y2="19"></line>
+                  </svg>
+                </div>
+              </div>
+              <h2 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-violet-400">Projects</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 transition-all duration-1000 opacity-100 translate-y-0">
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="" alt="" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">ANGELa - Your Personal Assistant</h3>
+                  <p class="text-gray-200 mb-4">Developed an AI agent that works as your assistant (and friend)</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Angular</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Python</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">SQL</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Google Firebase</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Improved and automated tasks using an AI agent</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Engineered multi-platforms integrated with different APIs</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <span class="text-sm text-gray-400 italic">Code confidential</span>
+                    <span class="text-sm text-gray-400 italic">Demo confidential</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="" alt="" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">PodPec</h3>
+                  <p class="text-gray-200 mb-4">Designed a responsive website for PodPec</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">AngularJS</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">HTML</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">CSS</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">TypeScript</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Firebase</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Developed and managed a web application for the Brazil's biggest livestock podcast</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Integrated APIs to get YouTube updated content</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Path-Planning-for-a-Turtlebot-using-RRT-Astar-hybrid-Algorithm"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a href="https://podpec.com.br/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Website</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <!-- <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <iframe
+                    src="https://www.youtube.com/embed/U7UHgr7ei_M"
+                    class="absolute top-0 left-0 w-full h-full"
+                    frameborder="0"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen=""></iframe>
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Autonomous Grasping Robot for Medical Waste</h3>
+                  <p class="text-gray-200 mb-4">Built an end-to-end software stack with perception, navigation, and manipulation to dispose of hazardous medical waste.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Python</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">ROS</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">OOP</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• 140% improvement in efficiency</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• 85% reduction in hazardous exposure</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/MARIO-COM"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/MARIO-COM/blob/master/README.md"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div> -->
+
+              <!-- <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/SLAM.png" alt="SLAM for Urban Search and Rescue" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">SLAM for Urban Search and Rescue</h3>
+                  <p class="text-gray-200 mb-4">Modeled a USR vehicle with Lidar and implemented SLAM using ROS for disaster area mapping.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">C++</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">ROS</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Lidar</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Multi-agent mobile robots that secure a hostage in an dynamic environment</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Enabled autonomous navigation in unstructured environments</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <span class="text-sm text-gray-400 italic">Code confidential</span>
+                    <span class="text-sm text-gray-400 italic">Demo confidential</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/data_driven.png" alt="Data-Driven Deep Learning based Motion Planner" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Data-Driven Deep Learning based Motion Planner</h3>
+                  <p class="text-gray-200 mb-4">Trained a DNN for robot path prediction and compared performance with traditional planners.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">TensorFlow</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Scikit-Learn</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Collected Environment Data using LIDAR sensor</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Trained a model to find the fastest path in the known environment</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Achieved 96% accuracy on fresh test data</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Data-driven-motion-planning-using-various-machine-learning-algorithms"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Data-driven-motion-planning-using-various-machine-learning-algorithms"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg>
+                        xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/Multi_stereo_vision.jpg" alt="3D Reconstruction using Stereo Vision" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">3D Reconstruction using Stereo Vision</h3>
+                  <p class="text-gray-200 mb-4">Stitched panoramas and estimated depth using stereo vision and epipolar geometry.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">OpenCV</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Python</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Utilized Epipolar Geometry to find similiarity in images</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Reconstruction of an environment using a series of images</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Accurate disparity map and depth estimation</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Stereo-Vision-to-estimate-depth-in-an-image"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Stereo-Vision-to-estimate-depth-in-an-image"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/human_detector.jpg" alt="Human Detection and Tracking" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Human Detection and Tracking</h3>
+                  <p class="text-gray-200 mb-4">Developed perception software to detect and track humans using SVMs in OpenCV.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">C++</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">OpenCV</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">SVM</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Yolov5</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Trained Yolo model to detect Humans in low exposure images</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Implemented a SVM to track the detected humans in live feed</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• 92% accuracy in real-time tracking</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Human-Detector-and-Tracker/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Human-Detector-and-Tracker/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <iframe
+                    src="https://www.youtube.com/embed/z0aSWJq3qpI"
+                    class="absolute top-0 left-0 w-full h-full"
+                    frameborder="0"
+                    allow="autoplay; fullscreen; picture-in-picture"
+                    allowfullscreen=""></iframe>
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Lane Detection &amp; Turn Prediction</h3>
+                  <p class="text-gray-200 mb-4">Built computer vision algorithms for autonomous driving lane tracking and turn prediction.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">OpenCV</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Python</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Numpy</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Canny Edge Detection for detecting road lines and type</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Used Sliding window algorithm to predict the amount of turn and the direction</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• 97% turn prediction accuracy</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Road-Lanes-detection-and-Turn-Prediction-using-Sliding-Window-Algorithm"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Road-Lanes-detection-and-Turn-Prediction-using-Sliding-Window-Algorithm"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/ur10.gif" alt="Automated Material Handling with UR10" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Automated Material Handling with UR10</h3>
+                  <p class="text-gray-200 mb-4">Created a robotic system for material handling with over 100 ROS topics in Gazebo.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">C++</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">ROS</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Gazebo</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Designed a system that calculates inverse kinematics of the robots</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Utlized Object detection to identify distinct objects to categorize in bins</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Boosted production efficiency significantly using automation</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/ARIAC-Software-Development"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/ARIAC-Software-Development"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/gantry_control.gif" alt="LQG &amp; LQR Control of Gantry Crane" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">LQG &amp; LQR Control of Gantry Crane</h3>
+                  <p class="text-gray-200 mb-4">Designed optimal controllers for a crane system with Kalman filters for noise compensation.</p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">MATLAB</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Control Theory</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Implemented a Luenberger Observer</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Minimized oscillations and control effort</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Control-system-for-two-pendulum-crane"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Control-system-for-two-pendulum-crane"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/neural_activity.png" alt="Exploratory Study: Linking Neural Activity Patterns to Behavioral Disorders" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Exploratory Study: Linking Neural Activity Patterns to Behavioral Disorders</h3>
+                  <p class="text-gray-200 mb-4">
+                    Investigating how EEG and fMRI neural activity patterns may serve as potential predictors for behavioral disorders such as ADHD, OCD, depression, and schizophrenia, grounded in
+                    abnormal psychology research
+                  </p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Python</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Data Science</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">fMRI</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">EEG</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Training a Deep Learning model on Open Source Neuroimaging Data</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Bridging Psychology Theories with Neural Activity Data Interpretation</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <span class="text-sm text-gray-400 italic">Code confidential</span>
+                    <span class="text-sm text-gray-400 italic">Demo confidential</span>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg overflow-hidden shadow-lg border border-cyan-900 hover:border-cyan-400 transition-all">
+                <div class="relative pt-[56.25%]">
+                  <img src="assets/cancer_cell.png" alt="Detection of Malignant Skin Cancer using Deep Learning" class="absolute top-0 left-0 w-full h-full object-cover" />
+                </div>
+                <div class="p-6">
+                  <h3 class="text-2xl font-bold text-white mb-2">Detection of Malignant Skin Cancer using Deep Learning</h3>
+                  <p class="text-gray-200 mb-4">
+                    A solution which can evaluate images and alert the dermatologists about the presence of melanoma has the potential to reduce a lot of manual effort needed in diagnosis.
+                  </p>
+                  <div class="flex flex-wrap gap-2 mb-4">
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">CNN</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Python</span>
+                    <span class="bg-gradient-to-r from-cyan-500 to-violet-500 text-white px-2 py-1 rounded-full text-sm">Hyperparamter Tuning</span>
+                  </div>
+                  <div class="space-y-2 mb-4">
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Built a Neural Network Architecture from Scratch</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Detects 9 different types of Malignant Cancers</p>
+                    <p class="text-gray-200 text-sm hover:text-cyan-400 transition-colors">• Achieved a model accuracy of 91%</p>
+                  </div>
+                  <div class="flex gap-4 flex-wrap items-center">
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Detection_of_Malignant_Skin_Cancer_using_a_CNN"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-cyan-400 hover:text-cyan-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-github">
+                        <path
+                          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                      </svg>
+                      <span>Code</span>
+                    </a>
+                    <a
+                      href="https://github.com/bharadwaj-chukkala/Detection_of_Malignant_Skin_Cancer_using_a_CNN"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex items-center gap-2 text-violet-400 hover:text-violet-300 transition-colors">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="20"
+                        height="20"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        class="lucide lucide-external-link">
+                        <path d="M15 3h6v6"></path>
+                        <path d="M10 14 21 3"></path>
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                      </svg>
+                      <span>Demo</span>
+                    </a>
+                  </div>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </section>
+
+        <!-- skills -->
+        <section id="skills" class="py-20 relative z-10">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center justify-center gap-4 mb-12">
+              <div class="relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-violet-400 to-cyan-400 rounded-lg blur opacity-75"></div>
+                <div class="relative bg-black rounded-lg p-4">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-code text-violet-400">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+              </div>
+              <h2 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-violet-400 to-cyan-400">Skills</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 transition-all duration-1000 opacity-100 translate-y-0">
+              <!-- <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex items-center gap-3 mb-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-code text-cyan-400">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  <h3 class="text-xl font-bold text-white">Programming Languages</h3>
+                </div>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Python</span>
+                      <span class="text-cyan-400">95%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 95%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Java</span>
+                      <span class="text-cyan-400">90%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 90%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">SQL</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">PHP</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">JavaScript</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">HTML</span>
+                      <span class="text-cyan-400">80%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 80%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">CSS</span>
+                      <span class="text-cyan-400">90%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 90%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div> -->
+
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex items-center gap-3 mb-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-code text-cyan-400">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  <h3 class="text-xl font-bold text-white">Programming Languages</h3>
+                </div>
+
+                <!-- GRID -->
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">Python</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">Java</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">SQL</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">PHP</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">JavaScript</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">HTML</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">CSS</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">C++</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">C#</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex items-center gap-3 mb-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-code text-cyan-400">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                  <h3 class="text-xl font-bold text-white">Frameworks</h3>
+                </div>
+
+                <!-- GRID -->
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">AngularJS</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">React</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">NodeJS</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">Bootstrap</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">OpenCV</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">TensorFlow</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">Apache</span>
+                  </div>
+                  <div class="bg-slate-900/50 rounded-xl p-4 text-center border border-violet-800 hover:border-cyan-400 transition">
+                    <span class="text-white font-semibold">DjangoDB</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex items-center gap-3 mb-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-cpu text-violet-400">
+                    <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                    <rect x="9" y="9" width="6" height="6"></rect>
+                    <path d="M15 2v2"></path>
+                    <path d="M15 20v2"></path>
+                    <path d="M2 15h2"></path>
+                    <path d="M2 9h2"></path>
+                    <path d="M20 15h2"></path>
+                    <path d="M20 9h2"></path>
+                    <path d="M9 2v2"></path>
+                    <path d="M9 20v2"></path>
+                  </svg>
+                  <h3 class="text-xl font-bold text-white">Frameworks</h3>
+                </div>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">AngularJS</span>
+                      <span class="text-cyan-400">95%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 95%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">NodeJS</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Bootstrap</span>
+                      <span class="text-cyan-400">90%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 90%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">OpenCV</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">TensorFlow</span>
+                      <span class="text-cyan-400">80%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 80%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex items-center gap-3 mb-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-pen-tool text-cyan-400">
+                    <path d="m12 19 7-7 3 3-7 7-3-3z"></path>
+                    <path d="m18 13-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                    <path d="m2 2 7.586 7.586"></path>
+                    <circle cx="11" cy="11" r="2"></circle>
+                  </svg>
+                  <h3 class="text-xl font-bold text-white">Hardware Platforms</h3>
+                </div>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Arduino</span>
+                      <span class="text-cyan-400">90%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 90%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Raspberry Pi</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">NVIDIA Jetson</span>
+                      <span class="text-cyan-400">80%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 80%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Industrial Robots</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Sensors &amp; Actuators</span>
+                      <span class="text-cyan-400">90%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 90%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-black/50 backdrop-blur-sm rounded-lg p-6 shadow-lg border border-violet-900 hover:border-violet-400 transition-all">
+                <div class="flex items-center gap-3 mb-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-monitor text-violet-400">
+                    <rect width="20" height="14" x="2" y="3" rx="2"></rect>
+                    <line x1="8" x2="16" y1="21" y2="21"></line>
+                    <line x1="12" x2="12" y1="17" y2="21"></line>
+                  </svg>
+                  <h3 class="text-xl font-bold text-white">Design Tools</h3>
+                </div>
+                <div class="space-y-4">
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">SolidWorks</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">AutoCAD</span>
+                      <span class="text-cyan-400">80%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 80%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">Fusion 360</span>
+                      <span class="text-cyan-400">75%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 75%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">KiCad</span>
+                      <span class="text-cyan-400">70%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 70%"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between mb-1">
+                      <span class="text-gray-200">3D Printing</span>
+                      <span class="text-cyan-400">85%</span>
+                    </div>
+                    <div class="w-full bg-slate-900/50 rounded-full h-2">
+                      <div class="bg-gradient-to-r from-cyan-500 to-violet-500 h-2 rounded-full transition-all duration-1000" style="width: 85%"></div>
+                    </div>
+                  </div>
+                </div>
+              </div> -->
+            </div>
+          </div>
+        </section>
+
+        <!-- contact -->
+        <section id="contact" class="py-20 relative z-10">
+          <div class="container mx-auto px-4">
+            <div class="flex items-center justify-center gap-4 mb-12">
+              <div class="relative">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 to-violet-400 rounded-lg blur opacity-75"></div>
+                <div class="relative bg-black rounded-lg p-4">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="32"
+                    height="32"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-mail text-cyan-400">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </div>
+              </div>
+              <h2 class="text-4xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 to-violet-400">Contact</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+              <div class="space-y-8" style="padding-top: 5rem; padding-left: 4rem">
+                <div class="flex items-center gap-4">
+                  <div class="bg-gradient-to-r from-cyan-500 to-violet-500 p-3 rounded-full">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-mail text-white">
+                      <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Email</h3>
+                    <p class="text-gray-200">fernandesjes@lakeforest.edu</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-4">
+                  <div class="bg-gradient-to-r from-violet-500 to-cyan-500 p-3 rounded-full">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-phone text-white">
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Phone</h3>
+                    <p class="text-gray-200">+55 21 980763310</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-4">
+                  <div class="bg-gradient-to-r from-cyan-500 to-violet-500 p-3 rounded-full">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-map-pin text-white">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="text-2xl font-bold text-white">Location</h3>
+                    <p class="text-gray-200">Chicago, Illinois</p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-4">
+                  <!-- <div class="bg-gradient-to-r from-violet-500 to-cyan-500 p-3 rounded-full">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      class="lucide lucide-calendar text-white">
+                      <path d="M8 2v4"></path>
+                      <path d="M16 2v4"></path>
+                      <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                      <path d="M3 10h18"></path>
+                    </svg>
+                  </div> -->
+                  <!-- <div>
+                    <h3 class="text-2xl font-bold text-white">Schedule a Meeting</h3>
+                    <a href="https://calendly.com/bharadwaj-chukkala" target="_blank" rel="noopener noreferrer" class="text-cyan-400 hover:text-cyan-300 transition-colors">Book a time slot</a>
+                  </div> -->
+                </div>
+              </div>
+              <form class="space-y-6">
+                <div>
+                  <label for="name" class="block text-xl font-semibold text-white mb-2">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="w-full bg-black/50 backdrop-blur-sm border border-cyan-900 focus:border-cyan-400 rounded-lg px-4 py-2 text-white focus:outline-none transition-colors"
+                    required=""
+                    value="" />
+                </div>
+                <div>
+                  <label for="email" class="block text-xl font-semibold text-white mb-2">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="w-full bg-black/50 backdrop-blur-sm border border-violet-900 focus:border-violet-400 rounded-lg px-4 py-2 text-white focus:outline-none transition-colors"
+                    required=""
+                    value="" />
+                </div>
+                <div>
+                  <label for="subject" class="block text-xl font-semibold text-white mb-2">Subject</label>
+                  <input
+                    type="text"
+                    id="subject"
+                    name="subject"
+                    class="w-full bg-black/50 backdrop-blur-sm border border-cyan-900 focus:border-cyan-400 rounded-lg px-4 py-2 text-white focus:outline-none transition-colors"
+                    required=""
+                    value="" />
+                </div>
+                <div>
+                  <label for="message" class="block text-xl font-semibold text-white mb-2">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    class="w-full bg-black/50 backdrop-blur-sm border border-violet-900 focus:border-violet-400 rounded-lg px-4 py-2 text-white focus:outline-none transition-colors"
+                    required=""></textarea>
+                </div>
+                <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-violet-500 hover:from-cyan-600 hover:to-violet-600 text-white font-semibold py-3 rounded-lg transition-colors">
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+
+        <!-- footer -->
+        <footer class="bg-black/80 backdrop-blur-sm py-8 relative z-20">
+          <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+              <div class="flex gap-4">
+                <a href="mailto:fernandesjes@lakeforest.edu" class="text-gray-400 hover:text-cyan-400">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-mail w-5 h-5">
+                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                  </svg>
+                </a>
+                <a href="https://github.com/joaoekfernandes" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-cyan-400">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-github w-5 h-5">
+                    <path
+                      d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                </a>
+                <a href="https://linkedin.com/in/joaoekfernandes/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-cyan-400">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-linkedin w-5 h-5">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect width="4" height="12" x="2" y="9"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </a>
+                <!-- <a href="https://calendly.com/joaoekfernandes" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-cyan-400">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-calendar w-5 h-5">
+                    <path d="M8 2v4"></path>
+                    <path d="M16 2v4"></path>
+                    <rect width="18" height="18" x="3" y="4" rx="2"></rect>
+                    <path d="M3 10h18"></path>
+                  </svg>
+                </a> -->
+              </div>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
